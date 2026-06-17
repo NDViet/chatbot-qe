@@ -34,7 +34,7 @@ pathspec==0.12.1
 pypdf==4.0.1
 beautifulsoup4==4.12.3
 markdown==3.5.2
-lxml==5.1.0
+lxml==6.1.0
 
 # Authentication
 python-jose[cryptography]==3.3.0
